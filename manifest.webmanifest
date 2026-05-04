@@ -1,0 +1,1 @@
+{"name":"Diet - Diet & Activity Tracker","short_name":"Diet","description":"Track your physical activity and get diet plans.","start_url":"/DietTracker/","display":"standalone","background_color":"#0f172a","theme_color":"#0f172a","lang":"en","scope":"/DietTracker/","icons":[{"src":"icon.svg","sizes":"192x192 512x512","type":"image/svg+xml","purpose":"any maskable"}]}
